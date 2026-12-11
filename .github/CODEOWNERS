@@ -1,0 +1,11 @@
+# Default code owners
+* @verifiedHuman18
+
+# Shared interfaces, build orchestration & repo infrastructure
+/packages/shared/ @verifiedHuman18
+/packages/core/src/build/ @verifiedHuman18
+/.github/ @verifiedHuman18
+/package.json @verifiedHuman18
+/pnpm-workspace.yaml @verifiedHuman18
+/tsconfig.base.json @verifiedHuman18
+

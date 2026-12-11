@@ -1,0 +1,30 @@
+{
+  "name": "@stupefy/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "stupefy": "./dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "stupefy-src": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "node -e \"import('node:fs').then(fs=>fs.rmSync('dist',{recursive:true,force:true}))\""
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.4.1",
+    "@stupefy/core": "workspace:*",
+    "@stupefy/dev-server": "workspace:*",
+    "@stupefy/shared": "workspace:*",
+    "commander": "^13.1.0"
+  }
+}

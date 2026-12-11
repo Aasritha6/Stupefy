@@ -1,0 +1,7 @@
+dist/
+coverage/
+node_modules/
+pnpm-lock.yaml
+.vscode/
+PRE_EVENT_ROADMAP.md
+roadmap/
