@@ -2,7 +2,7 @@
 
 **Write in Markdown. Publish beautifully.**
 
-A modular, Markdown-first static site generator built in TypeScript and Node.js during **OpenCode '26** (13 December 2026 – 17 January 2027) and maintained beyond it.
+Stupefy is a modular, Markdown-first static site generator that transforms Markdown files into complete, responsive and deployable websites. It aims to make publishing simple for writers and developers.
 
 ## Quickstart (Local Development)
 
