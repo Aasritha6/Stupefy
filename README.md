@@ -9,7 +9,7 @@ Stupefy is a modular, Markdown-first static site generator that transforms Markd
 > **Prerequisites:** Node.js (Active or Maintenance LTS, see `.nvmrc`) and `pnpm`.
 
 ```bash
-git clone https://github.com/<ORG>/Stupefy.git
+git clone https://github.com/opencodeiiita/Stupefy.git
 cd Stupefy
 pnpm install
 pnpm build

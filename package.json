@@ -5,7 +5,7 @@
   "packageManager": "pnpm@12.29.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/<ORG>/Stupefy.git"
+    "url": "https://github.com/opencodeiiita/Stupefy.git"
   },
   "engines": {
     "node": ">=22.0.0",
