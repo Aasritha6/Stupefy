@@ -1,0 +1,12 @@
+# Enforce LF line endings across all OSes so Prettier checks pass on Windows
+* text=auto eol=lf
+
+# Explicitly treat binary files as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary

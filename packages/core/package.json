@@ -23,6 +23,6 @@
     "@stupefy/shared": "workspace:*",
     "cosmiconfig": "^9.0.0",
     "fast-glob": "^3.3.3",
-    "zod": "^3.24.2"
+    "zod": "^4.6.7"
   }
 }
