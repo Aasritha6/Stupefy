@@ -1,10 +1,39 @@
-# Stupefy
+<div align="center">
+
+# ⚡ Stupefy
 
 **Write in Markdown. Publish beautifully.**
 
-Stupefy is a modular, Markdown-first static site generator that transforms Markdown files into complete, responsive and deployable websites. It aims to make publishing simple for writers and developers.
+A modular, Markdown-first static site generator built in TypeScript and Node.js during **OpenCode '26** (13 Dec 2026 – 17 Jan 2027) and maintained beyond it.
 
-## Quickstart (Local Development)
+<p>
+  <a href="https://github.com/opencodeiiita/Stupefy/actions/workflows/ci.yml">
+    <img src="https://github.com/opencodeiiita/Stupefy/actions/workflows/ci.yml/badge.svg" alt="CI Status" />
+  </a>
+  <img src="https://img.shields.io/badge/node-%3E%3D22-339933?logo=node.js&logoColor=white" alt="Node.js >= 22" />
+  <img src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white" alt="TypeScript Strict" />
+  <img src="https://img.shields.io/badge/pnpm-monorepo-F69220?logo=pnpm&logoColor=white" alt="pnpm Monorepo" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License" />
+  </a>
+  <img src="https://img.shields.io/badge/OpenCode-'26-6366F1" alt="OpenCode '26" />
+</p>
+
+<p>
+  <a href="#-quickstart">Quickstart</a> •
+  <a href="#-architecture--packages">Packages</a> •
+  <a href="#-contributing-opencode-26">OpenCode '26</a> •
+  <a href="#-contributors">Contributors</a>
+</p>
+
+</div>
+
+---
+
+> [!NOTE]
+> Stupefy is currently in active open-source development for **OpenCode '26** (target release `v0.1.0`). Check the open issues and [CONTRIBUTING.md](CONTRIBUTING.md) to jump in!
+
+## 🚀 Quickstart
 
 > **Prerequisites:** Node.js (Active or Maintenance LTS, see `.nvmrc`) and `pnpm`.
 
@@ -22,24 +51,93 @@ Run the CLI locally from the workspace once implemented:
 pnpm --filter @stupefy/cli exec stupefy --help
 ```
 
-## Architecture & Docs
+<details>
+<summary>🛠️ All workspace commands & repository layout</summary>
 
-- [Architecture Overview](docs/architecture.md)
-- [Getting Started](docs/getting-started.md)
-- [Configuration Reference](docs/configuration.md)
-- [Contributing Guide](CONTRIBUTING.md)
+### Available Scripts
 
-## Packages
+| Command                             | Description                                      |
+| ----------------------------------- | ------------------------------------------------ |
+| `pnpm build`                        | Compile all TypeScript workspace packages        |
+| `pnpm typecheck`                    | Run `tsc --noEmit` across all packages           |
+| `pnpm lint`                         | Run ESLint (strict TS + package boundary checks) |
+| `pnpm format` / `pnpm format:check` | Format or verify files with Prettier             |
+| `pnpm test`                         | Run Vitest unit & integration suites             |
+| `pnpm test:coverage`                | Run Vitest with V8 coverage reporting            |
+| `pnpm clean`                        | Remove build outputs across all packages         |
+
+### Repository Layout
+
+```text
+stupefy/
+├── packages/          # cli, core, markdown, renderer, dev-server, shared
+├── themes/default/    # Default theme layouts, partials, styles
+├── templates/starter/ # Starter template used by `stupefy init`
+├── examples/          # Sample blog site
+├── assets/brand/      # Logo, wordmark, favicon, brand guide
+├── docs/              # Architecture, configuration & user guides
+└── tests/             # Markdown edge-case fixtures & Playwright e2e tests
+```
+
+</details>
+
+---
+
+## 🧱 Architecture & Packages
 
 | Package               | Responsibility                                                            |
 | --------------------- | ------------------------------------------------------------------------- |
 | `@stupefy/cli`        | Command-line interface (`init`, `build`, `dev`)                           |
 | `@stupefy/core`       | Configuration, content discovery, URLs, assets, build orchestrator        |
-| `@stupefy/markdown`   | Unified/remark/rehype Markdown pipeline, frontmatter, syntax highlighting |
-| `@stupefy/renderer`   | Nunjucks template engine, layouts, partials                               |
-| `@stupefy/dev-server` | Local HTTP server, Chokidar file watcher, WebSocket live reload           |
-| `@stupefy/shared`     | Shared TypeScript interfaces, constants, and utilities                    |
+| `@stupefy/markdown`   | `unified` / `remark` / `rehype` pipeline, frontmatter, Shiki highlighting |
+| `@stupefy/renderer`   | Nunjucks template engine, layout resolution, partials                     |
+| `@stupefy/dev-server` | Local HTTP server, Chokidar watcher, WebSocket live reload                |
+| `@stupefy/shared`     | Shared TypeScript contracts, constants, and utilities                     |
 
-## License
+### Docs
 
-[MIT](LICENSE)
+- [Architecture Overview](docs/architecture.md) _(package boundaries + 5 pipeline diagrams)_
+- [Getting Started](docs/getting-started.md)
+- [Configuration Reference](docs/configuration.md)
+
+---
+
+## 🧰 Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm" />
+  <img src="https://img.shields.io/badge/Unified_%2F_Remark-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Unified and Remark" />
+  <img src="https://img.shields.io/badge/Nunjucks-1C4913?style=for-the-badge" alt="Nunjucks" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+</p>
+
+---
+
+## 🏆 Contributing (OpenCode '26)
+
+1. **Register** at `events.geekhaven.in` and join `#stupefy` on the OpenCode Discord server.
+2. **Fork & clone** the repository, then verify `pnpm install && pnpm build && pnpm test`.
+3. **Pick an issue** (Open for All, Competitive, or comment to claim an available FCFS issue).
+4. **Open a PR** from your fork with **`Issue: #<number>` as the first line** of the description and a Conventional Commit title (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening your first PR, and please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md).
+
+---
+
+## 👥 Contributors
+
+Thanks to everyone helping build Stupefy! See everyone's profile in [CONTRIBUTORS/](CONTRIBUTORS/).
+
+<a href="https://github.com/opencodeiiita/Stupefy/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=opencodeiiita/Stupefy" alt="Stupefy Contributors" />
+</a>
+
+---
+
+<div align="center">
+  <sub>Licensed under <a href="LICENSE">MIT</a> • Built in the open during OpenCode '26</sub>
+</div>
