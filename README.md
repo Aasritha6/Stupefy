@@ -17,12 +17,16 @@ A modular, Markdown-first static site generator built in TypeScript and Node.js 
     <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License" />
   </a>
   <img src="https://img.shields.io/badge/OpenCode-'26-6366F1" alt="OpenCode '26" />
+  <a href="https://discord.gg/W87xcfWYx">
+    <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white" alt="Discord Community" />
+  </a>
 </p>
 
 <p>
   <a href="#-quickstart">Quickstart</a> •
   <a href="#-architecture--packages">Packages</a> •
   <a href="#-contributing-opencode-26">OpenCode '26</a> •
+  <a href="#-mentor">Mentor</a> •
   <a href="#-contributors">Contributors</a>
 </p>
 
@@ -119,12 +123,20 @@ stupefy/
 
 ## 🏆 Contributing (OpenCode '26)
 
-1. **Register** at `events.geekhaven.in` and join `#stupefy` on the OpenCode Discord server.
+1. **Register** at `events.geekhaven.in` and join `#stupefy` on the [OpenCode Discord server](https://discord.gg/W87xcfWYx).
 2. **Fork & clone** the repository, then verify `pnpm install && pnpm build && pnpm test`.
 3. **Pick an issue** (Open for All, Competitive, or comment to claim an available FCFS issue).
 4. **Open a PR** from your fork with **`Issue: #<number>` as the first line** of the description and a Conventional Commit title (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening your first PR, and please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and [Security Policy](SECURITY.md).
+
+---
+
+## 🧑‍🏫 Mentor
+
+| Name           | GitHub                                                 | Discord          | Community                                                         |
+| -------------- | ------------------------------------------------------ | ---------------- | ----------------------------------------------------------------- |
+| **Ayush Saha** | [@verifiedHuman18](https://github.com/verifiedHuman18) | `_verifiedHuman` | [OpenCode '26 Discord (`#stupefy`)](https://discord.gg/W87xcfWYx) |
 
 ---
 
